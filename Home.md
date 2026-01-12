@@ -22,3 +22,14 @@ The system is intended to support student management, communication, attendance 
 ## Project Status
 The team is currently in the requirements gathering phase, including meetings with the organization representatives.
 
+## Upcoming Meeting
+Date: 15/1/2026
+Goal: Understand the organization’s needs, user roles, and system requirements.
+
+## Meeting Summary 15/1/2026
+- Discussed general system goals
+- Identified main user roles
+ 
+
+
+
