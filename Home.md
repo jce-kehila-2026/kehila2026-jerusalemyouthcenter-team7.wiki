@@ -22,6 +22,16 @@ The system is intended to support student management, communication, attendance 
 ## Project Status
 The team is currently in the requirements gathering phase, including meetings with the organization representatives.
 
+## Client Meeting – Preparation
+
+This section contains the initial preparation for the client meeting.
+
+### Key Questions
+- What is the main goal of the system?
+- Who are the end users?
+- What are the core features required for MVP?
+- Are there any technical or business constraints?
+
 ## Upcoming Meeting
 Date: 15/1/2026
 Goal: Understand the organization’s needs, user roles, and system requirements.
