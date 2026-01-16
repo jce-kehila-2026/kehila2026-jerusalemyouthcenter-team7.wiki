@@ -39,6 +39,7 @@ Goal: Understand the organization’s needs, user roles, and system requirements
 ## Meeting Summary 15/1/2026
 - Discussed general system goals
 - Identified main user roles
+
  
 
 
