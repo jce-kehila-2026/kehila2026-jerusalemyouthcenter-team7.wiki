@@ -59,33 +59,7 @@ The admin sends a private message or announcement.
 - Message delivery failure.
 
 
-## Use Case: Send Message
 
-### Actors
-- Admin
-- Student
-
-### Description
-The admin sends a private message or announcement.
-
-### Pre-Conditions
-- Admin is logged in.
-
-### Post-Conditions
-- Message is saved and delivered.
-
-### Main Flow
-1. Admin selects Messages.
-2. Admin chooses message type.
-3. Admin selects recipient(s).
-4. Admin writes message.
-5. Admin sends message.
-
-### Alternative Flows
-- Empty message content.
-
-### Exceptions
-- Message delivery failure.
 
 ## Use Case: Create Event
 
@@ -166,32 +140,6 @@ The admin records and manages attendance.
 ### Exceptions
 - Database error.
 
-## Use Case: Manage Attendance
-
-### Actors
-- Admin
-
-### Description
-The admin records and manages attendance.
-
-### Pre-Conditions
-- Admin is logged in.
-- Event exists.
-
-### Post-Conditions
-- Attendance is saved.
-
-### Main Flow
-1. Admin selects Attendance.
-2. Admin selects event.
-3. Admin marks attendance.
-4. Admin saves attendance.
-
-### Alternative Flows
-- Student not found.
-
-### Exceptions
-- Database error.
 
 
 
