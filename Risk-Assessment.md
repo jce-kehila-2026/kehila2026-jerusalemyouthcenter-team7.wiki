@@ -1,26 +1,10 @@
+## Risk Assessment
 
-### Login Risks
-- Incorrect phone number may prevent the user from logging in.
-- Database unavailability may block authentication.
-- Unauthorized access attempts may occur.
-
-### Send Message Risks
-- Messages may fail to send due to network issues.
-- Message content may be empty or invalid.
-- Notifications may not be delivered on time.
-
-### Manage Attendance Risks
-- Attendance data may not be saved due to database errors.
-- Admin may mark incorrect attendance by mistake.
-- System failure during saving may cause data loss.
-
-### Create Events Risks
-- Database Transaction Failure: The event fails to save or results in a partial save during the database write process.
-- Unauthorized Privilege Escalation: A non-admin user (Student) successfully accesses and executes the "Create Event" function.
-- Notification Service Dropout: The event is stored in the database, but the system fails to trigger or deliver notifications to the student population.
-
-### View Calendar Risks
-- Incorrect or Outdated Calendar Data 
-- Unauthorized Access to Calendar Information
-- Database Connectivity Failure 
-
+- Availability risk due to academic workload.
+- Time management and deadline pressure.
+- Communication and coordination issues within the team.
+- Facing difficulties building an application, not a website, and getting the approvals from the Apple App Store 
+- Technical integration challenges.
+- Platform compatibility between Android and iOS.
+![WhatsApp Image 2026-01-25 at 13 03 45](https://github.com/user-attachments/assets/2212143b-6c27-47ba-8bf6-aa9d756f715c)
+![WhatsApp Image 2026-01-25 at 13 03 20](https://github.com/user-attachments/assets/25a3d5b4-9de1-45d5-a7af-4e235a7517ff)
