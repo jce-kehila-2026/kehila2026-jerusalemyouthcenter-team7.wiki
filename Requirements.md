@@ -32,18 +32,26 @@
 
 - The system shall support multiple forms as provided by the client.
 
+- The application shall be available on Android devices.
+
+- The application shall be available on iOS devices.
+
 ### Non-Functional Requirements
 
 - The system shall support both Arabic and Hebrew languages.
 
 - The system shall allow users to switch the application language at any time.
 
-- The application shall be available on Android devices.
-
-- The application shall be available on iOS devices.
-
 - The system shall use the provided logo and color palette.
 
 - The system shall be user-friendly and easy to navigate.
 
 - The system shall store user data, events, and messages securely.
+
+- To prevent system bottlenecks during peak traffic, database queries must return results in under 2 seconds.
+
+- The system must maintain a 99.9% uptime guarantee to ensure students can register for events at any time.
+
+- The UI is designed to be user-friendly for all defined personas, user-friendly interface: An intuitive, mobile-first design that allows students and staff to navigate the system instantly and complete tasks without any prior training or technical guidance.
+
+- A mobile-first interface optimized for speed, allowing students to complete core tasks—like checking attendance or registering for an event—in under 10 seconds.
