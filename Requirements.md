@@ -23,8 +23,8 @@
 
 
 ### Non-Functional Requirements
--The system shall use the provided logo and color palette.
--The system shall store user data, events, and messages securely.
+- The system shall use the provided logo and color palette.
+- The system shall store user data, events, and messages securely.
 - To prevent system bottlenecks during peak traffic, database queries must return results in under 2 seconds.
 - The system must maintain a 99.9% uptime guarantee to ensure students can register for events at any time.
 - The application shall provide an intuitive, mobile-first interface that allows students and staff to navigate the system instantly and complete core tasks such as checking attendance or registering for an event - in under 10 seconds, without any prior training or technical guidance.
