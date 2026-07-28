@@ -10,7 +10,7 @@ This project was developed for the Jerusalem Youth Center, an organization that 
 * [[Risk Assessment]]
 * [[Use Case]] / [[Use Case Templates]]
 * [[Test Plan]]
-* [[Assignments]]
+* [[תיעוד התוכנה מקהלת הנוער הירושלמית]]
 
 ## Target Users
 - **Admin** — choir staff managing students, events, content, forms, and the leaderboard
