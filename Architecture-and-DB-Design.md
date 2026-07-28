@@ -1,6 +1,6 @@
 # Architecture and DB Design
 
-# Architecture and DB Design
+
 
 ## System Architecture
 The system follows a layered architecture that separates concerns into four main layers: Presentation, Application, Domain, and Data.
