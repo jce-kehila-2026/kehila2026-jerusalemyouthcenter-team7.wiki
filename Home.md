@@ -30,7 +30,7 @@ This project was developed for the Jerusalem Youth Center, an organization that 
 - Phone OTP signup, self-service password recovery, and biometric (Face ID / fingerprint) login
 
 ## Project Status
-The project is complete and in the final handover phase to the Jerusalem Youth Center. All core modules described above are implemented and tested — see [[Test Plan]] for the full test suite (78 test cases, 100% pass rate).
+The project is complete and in the final handover phase to the Jerusalem Youth Center. All core modules described above are implemented and tested , see [[Test Plan]] for the full test suite (78 test cases, 100% pass rate).
 
 ## Contact
 For any questions or concerns, please open an issue in the GitHub repository.
