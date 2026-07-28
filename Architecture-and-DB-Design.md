@@ -58,10 +58,3 @@ Verified against the live Firestore console (17 collections):
 - Role-based access is enforced in `firestore.rules` (helper functions `isAdmin()`, `isSuperAdmin()`, `isSinger()`), and Storage rules require authentication for all operations.
 - Biometric login credentials are stored only on-device via `expo-secure-store` (AES-encrypted) and are never sent to the server.
 
-<img width="767" height="831" alt="Architecture" src="https://github.com/user-attachments/assets/4c7a338a-7d1b-4189-904c-671f0d3edea7" />
-
-## Database Design (ERD)
-The database is designed using a relational model that represents the core entities and their relationships, such as users, events, messages, and attendance.  
-It supports efficient data management and ensures consistency across the system.
-
-<img width="1234" height="1600" alt="Database" src="https://github.com/user-attachments/assets/23a66be1-abc7-4076-acb1-80e40aea8f05" />
