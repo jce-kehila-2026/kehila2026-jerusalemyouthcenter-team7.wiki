@@ -46,10 +46,10 @@ Verified against the live Firestore console (17 collections):
 | `leaderboard_config` | Active challenge configuration for the leaderboard |
 | `library` | Music library — files (Storage) + YouTube links |
 | `messages` | Direct and group chat messages |
-| `metadata` | *To confirm with the team — app-level metadata not yet documented* |
+| `metadata` | *Stores the years available in the app* |
 | `notifications` | Notifications — title, body, type, is_read, target_uid |
 | `rejection` | *To confirm with the team — likely paired with `join_requests` for rejected applications* |
-| `rsvps` | *To confirm with the team — event RSVP/response records; not the same as the `event_students` collection referenced in the codebase, which doesn't appear in the live console (possibly unused/empty)* |
+| `rsvps` | *Student RSVP records for events — whether a student wants to attend a specific event.  * |
 | `users` | Unified user profiles — name, role, phone, group_id, is_online, last_seen, awarded_achievements |
 | `voice_types` | Available voice types *(code/README reference this as `voice-types` with a hyphen — worth double-checking the actual name in use)* |
 
