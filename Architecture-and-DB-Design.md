@@ -49,7 +49,7 @@ Verified against the live Firestore console (17 collections):
 | `metadata` | *Stores the years available in the app* |
 | `notifications` | Notifications — title, body, type, is_read, target_uid |
 | `rejection` | *To confirm with the team — likely paired with `join_requests` for rejected applications* |
-| `rsvps` | *Student RSVP records for events — whether a student wants to attend a specific event.  * |
+| `rsvps` | *Student RSVP records for events — whether a student wants to attend a specific event.* |
 | `users` | Unified user profiles — name, role, phone, group_id, is_online, last_seen, awarded_achievements |
 | `voice_types` | Available voice types *(code/README reference this as `voice-types` with a hyphen — worth double-checking the actual name in use)* |
 
