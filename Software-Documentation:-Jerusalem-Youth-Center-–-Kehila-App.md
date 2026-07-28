@@ -1,6 +1,6 @@
 # Software Documentation: Jerusalem Youth Center – Kehila App
 
-> **External link status:** As of this submission, the final hosting link/publication has not yet been received from the organization — the organization's point of contact is currently unavailable (hospitalized). In coordination with the instructor, this document is submitted without the external link at this stage, and the link will be added to this Wiki page as soon as it is received.
+**External link status:** As of this submission, the final hosting link/publication has not yet been received from the organization — the organization's point of contact is currently unavailable (hospitalized). In coordination with the instructor, this document is submitted without the external link at this stage, and the link will be added to this Wiki page as soon as it is received.
 
 ---
 
