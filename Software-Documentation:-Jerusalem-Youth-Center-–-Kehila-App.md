@@ -80,7 +80,7 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 
 **Notifications**
 
- The admin has a two section notifications one for receiving notifications from messages and the other one for receiving notifications about student submitted a form.
+ The admin has a two sections notifications one for receiving notifications from messages and the other one for receiving notifications about student submitted a form.
 
 **Managing Admin Accounts and Join Requests**
 1. Adding/removing an admin account is done via the "Manage Admins" modal — **this action is available to Super Admin users only**: creating a new admin account (email + temporary password), or deleting an existing account.
@@ -95,7 +95,7 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 
 **Statistics**
 
-The Statistics page provides real-time data visualisations and key metrics regarding singer demographics, program cohorts, attendance, and choir events. 
+The Statistics page provides real-time data visualizations and key metrics regarding singer demographics, program cohorts, attendance, and choir events. 
 
 1. Interactive Filters
 At the top of the dashboard, administrators can filter the entire dataset dynamically:
@@ -140,7 +140,7 @@ The role is assigned to each user when their account is created, and stored in t
 5. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
 6. **Forms:** the "Pending Forms" screen shows forms not yet submitted; tapping a form opens the fill-in screen.
 7. **Messages:** send and receive personal and group messages, including images, files, and voice records.
-8. **Notifications** have a two section notifications one for messages and one for events and forms. 
+8. **Notifications** have a two sections notifications one for messages and one for events and forms. 
 8. **Personal dashboard:** shows the attendance streak, leaderboard ranking, awarded achievements, and upcoming events.
 9. **Forgot password:** "Forgot Password" screen — enter phone number → receive OTP code → set a new password, with no need to contact an admin.
 
