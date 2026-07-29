@@ -135,12 +135,12 @@ The role is assigned to each user when their account is created, and stored in t
 ### 4.3 Step-by-Step Usage — Singers (Students)
 1. **Sign up:** Signup screen → enter personal details → verify phone number via a one-time SMS code (OTP) → submit. (SMS verification is available only in the native app — iOS/Android — not on the Web version.) This creates a **join request** — the account is not fully active yet. An admin reviews the request to confirm the applicant is a genuine choir member, and either approves it (the student gains full access) or rejects it.
 2. **Log in:** using a phone number and password.
-3. **Singers:**only students with the same year and the same voice type can communicate and see parts of each others information.  
+3. **Singers:** only students with the same year and the same voice type can communicate and see parts of each others information.  
 4. **Events and calendar:** the "Events" screen shows events relevant to the student's group, in list or calendar view.
 5. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
 6. **Forms:** the "Pending Forms" screen shows forms not yet submitted; tapping a form opens the fill-in screen.
 7. **Messages:** send and receive personal and group messages, including images, files, and voice records.
-8. **Notifications** have a two sections notifications one for messages and one for events and forms. 
+8. **Notifications:** have a two sections notifications one for messages and one for events and forms. 
 8. **Personal dashboard:** shows the attendance streak, leaderboard ranking, awarded achievements, and upcoming events.
 9. **Forgot password:** "Forgot Password" screen — enter phone number → receive OTP code → set a new password, with no need to contact an admin.
 
