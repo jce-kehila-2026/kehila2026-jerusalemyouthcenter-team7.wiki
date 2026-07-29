@@ -84,6 +84,37 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
    - **Adjust** — manually award/deduct points for a specific student, and reset the leaderboard entirely.
 2. Managing achievements (badges) via the dedicated modal: create/edit/delete badge types (emoji, title, color), and award/remove a badge from a specific student.
 
+**Statistics**
+
+The Statistics page provides real-time data visualisations and key metrics regarding singer demographics, program cohorts, attendance, and choir events. 
+
+1. Interactive Filters
+At the top of the dashboard, administrators can filter the entire dataset dynamically:
+* **Join Year:** Filter statistics by specific intake calendar years (e.g., `2024`, `2025`, `2026`, or `All Years`).
+* **Program Year (Cohort):** Filter by program progression level (e.g., `Year 1`, `Year 2`, `Year 3`, or `All Cohorts`).
+
+2. Key Metric Cards
+* **Total Students:** Displays the total count of singers based on the active filters.
+* **Avg Attendance:** Tracks overall attendance rate (% present vs. absent across recorded events).
+* **Female / Male Counters:** Highlights the numerical count and relative percentage breakdown of female and male singers.
+
+3. Charts & Visualizations
+
+- **Gender Split (Donut Chart)**
+   * Shows the overall proportion and raw headcount of female vs. male singers.
+
+- **By Cohort (Stacked Bar Charts)**
+   * Displays the demographic breakdown (Female / Male distribution) within each individual Program Year.
+
+- **Singers Per Join Year (Bar Chart)**
+   * Illustrates recruitment trends over time by plotting total enrolled singers per calendar intake year.
+
+- **Events Per Month (Bar Chart)**
+   * Tracks choir activity levels by displaying the total number of scheduled events per month.
+
+- **Attendance % By Year**
+   * Displays year-over-year attendance trends.
+
 ### 4.2 Permissions Management
 The system is based on **three roles**:
 - **Super Admin** — all Admin permissions, plus: creating and deleting other admin accounts (via the "Manage Admins" screen).
@@ -94,7 +125,7 @@ The role is assigned to each user when their account is created, and stored in t
 
 ### 4.3 Step-by-Step Usage — Singers (Students)
 1. **Sign up:** Signup screen → enter personal details → verify phone number via a one-time SMS code (OTP) → submit. (SMS verification is available only in the native app — iOS/Android — not on the Web version.) This creates a **join request** — the account is not fully active yet. An admin reviews the request to confirm the applicant is a genuine choir member, and either approves it (the student gains full access) or rejects it.
-2. **Log in:** using a phone number and password, or via Face ID / fingerprint after a one-time setup via the profile screen.
+2. **Log in:** using a phone number and password.
 3. **Singers:**only students with the same year and the same voice type can communicate and see parts of each others information.  
 4. **Events and calendar:** the "Events" screen shows events relevant to the student's group, in list or calendar view.
 5. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
