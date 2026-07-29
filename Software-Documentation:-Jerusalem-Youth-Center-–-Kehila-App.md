@@ -79,6 +79,7 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 3. React to a message with an emoji, send a forward message, reply to a specific message, delete a message and can send images and voice records.
 
 **Notifications**
+
  The admin has a two section notifications one for receiving notifications from messages and the other one for receiving notifications about student submitted a form.
 
 **Managing Admin Accounts and Join Requests**
