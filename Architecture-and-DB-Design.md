@@ -42,6 +42,7 @@ Verified against the live Firestore console (17 collections):
 | `forms` | Forms & surveys created by admins |
 | `groups` | Choir year groups |
 | `join_requests` | Pending singer join requests awaiting admin approval/rejection |
+| `join_years` | stores custom calendar years added by administrators to enable forward-looking filtering in the statistics dashboard |
 | `leaderboard` | Singer rankings (points, voice type) |
 | `leaderboard_config` | Active challenge configuration for the leaderboard |
 | `library` | Music library — files (Storage) + YouTube links |
