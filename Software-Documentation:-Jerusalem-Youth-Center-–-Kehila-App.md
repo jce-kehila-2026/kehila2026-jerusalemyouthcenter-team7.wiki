@@ -49,15 +49,18 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 ### 4.1 Step-by-Step Usage — System Administrator (Admin)
 
 **Managing Students**
-1. Open the "Students" screen from the bottom navigation menu.
+1. Open the "Singers" screen from the bottom navigation menu.
 2. Search for a student by name, or filter by year group / voice type.
-3. Tapping a student opens their full profile — personal details, parent information, and attendance history.
-4. Edit the student's details and save, including changing their assigned group.
+3. Can see the join requests by a floating button on the side of the page and can approve them or not. 
+4. Seeing each students points and if he's online or offline and can communicate him by pressing the message button besides his name. 
+5. Tapping a student opens their full profile — personal details, parent information, attendance history, and can change their assigned group.
+6. Edit the student's details and save. 
 
-**Managing Year Groups and Voice Types**
-1. Open the "Manage Years" screen.
-2. Add a new group, or delete a custom group (the default groups, Year 1–3, cannot be deleted).
-3. In the same way, custom voice types can be added/deleted (the default types — Soprano, Alto, Tenor, Bass — are protected from deletion).
+**Managing Years and Voice Types**
+1. Open the "Manage Years & Voice Types" screen.
+2. Add a new group (year 4, year 5, .... )
+3. Add a new voice type 
+4. Add a new year only for the statistics page (2027, 2028, ...)
 
 **Managing Events and Attendance**
 1. On the "Events" screen, events (rehearsals/performances) can be created, edited, and deleted, including date, time, location, and group assignment.
@@ -92,12 +95,13 @@ The role is assigned to each user when their account is created, and stored in t
 ### 4.3 Step-by-Step Usage — Singers (Students)
 1. **Sign up:** Signup screen → enter personal details → verify phone number via a one-time SMS code (OTP) → submit. (SMS verification is available only in the native app — iOS/Android — not on the Web version.) This creates a **join request** — the account is not fully active yet. An admin reviews the request to confirm the applicant is a genuine choir member, and either approves it (the student gains full access) or rejects it.
 2. **Log in:** using a phone number and password, or via Face ID / fingerprint after a one-time setup via the profile screen.
-3. **Events and calendar:** the "Events" screen shows events relevant to the student's group, in list or calendar view.
-4. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
-5. **Forms:** the "Pending Forms" screen shows forms not yet submitted; tapping a form opens the fill-in screen.
-6. **Messages:** send and receive personal and group messages, including images, files, and voice notes.
-7. **Personal dashboard:** shows the attendance streak, leaderboard ranking, awarded achievements, and upcoming events.
-8. **Forgot password:** "Forgot Password" screen — enter phone number → receive OTP code → set a new password, with no need to contact an admin.
+3. **Singers:**only students with the same year and the same voice type can communicate and see parts of each others information.  
+4. **Events and calendar:** the "Events" screen shows events relevant to the student's group, in list or calendar view.
+5. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
+6. **Forms:** the "Pending Forms" screen shows forms not yet submitted; tapping a form opens the fill-in screen.
+7. **Messages:** send and receive personal and group messages, including images, files, and voice notes.
+8. **Personal dashboard:** shows the attendance streak, leaderboard ranking, awarded achievements, and upcoming events.
+9. **Forgot password:** "Forgot Password" screen — enter phone number → receive OTP code → set a new password, with no need to contact an admin.
 
 ---
 
@@ -108,9 +112,6 @@ Make sure the phone number was entered in a valid Israeli format. The OTP servic
 
 **A student is "locked" with a temporary password**
 When an admin resets a student's password, on the next login the student will see a modal requiring them to set a new password before continuing to use the app.
-
-**Unable to delete a specific year group or voice type**
-The default groups (Year 1–3) and the basic voice types (Soprano/Alto/Tenor/Bass) are intentionally protected from deletion, to preserve the integrity of existing data in the system.
 
 **Biometric authentication is not working**
 Make sure biometrics are set up and enabled at the device level (device settings), and that the permission was granted once via the profile screen. It can be disabled and reset via that same screen.
