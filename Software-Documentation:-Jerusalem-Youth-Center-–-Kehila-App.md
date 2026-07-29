@@ -73,6 +73,14 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 1. Create a new form via the "Forms" screen → "Create Form."
 2. View all responses submitted for a form via the "Form Submissions" screen.
 
+**Messages**
+1. Sending messages to each student alone and get notifications from them.
+2. Making groups so that the admin can send message to a group of students (e.g., make a group of year 1 students so the admin can send a message to all of them once instead of sending to each one)
+3. React to a message with an emoji, send a forward message, reply to a specific message, delete a message and can send images and voice records.
+
+**Notifications**
+ The admin has a two section notifications one for receiving notifications from messages and the other one for receiving notifications about student submitted a form.
+
 **Managing Admin Accounts and Join Requests**
 1. Adding/removing an admin account is done via the "Manage Admins" modal — **this action is available to Super Admin users only**: creating a new admin account (email + temporary password), or deleting an existing account.
 2. Approving/rejecting join requests from new students — via the "Needs Attention" panel on the main dashboard, or via the dedicated join-requests modal (also available to a regular Admin). The admin reviews the applicant's details to confirm they are a genuine choir member: approving grants the student full access, while rejecting keeps the request out of the active roster.
@@ -130,7 +138,8 @@ The role is assigned to each user when their account is created, and stored in t
 4. **Events and calendar:** the "Events" screen shows events relevant to the student's group, in list or calendar view.
 5. **Music library:** view/listen to materials assigned to the student's group and to materials shared with everyone.
 6. **Forms:** the "Pending Forms" screen shows forms not yet submitted; tapping a form opens the fill-in screen.
-7. **Messages:** send and receive personal and group messages, including images, files, and voice notes.
+7. **Messages:** send and receive personal and group messages, including images, files, and voice records.
+8. **Notifications** have a two section notifications one for messages and one for events and forms. 
 8. **Personal dashboard:** shows the attendance streak, leaderboard ranking, awarded achievements, and upcoming events.
 9. **Forgot password:** "Forgot Password" screen — enter phone number → receive OTP code → set a new password, with no need to contact an admin.
 
