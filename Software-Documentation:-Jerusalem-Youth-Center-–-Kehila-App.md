@@ -74,7 +74,7 @@ Environment requirements: Node.js version 18 or higher, Expo CLI, and the Expo G
 2. View all responses submitted for a form via the "Form Submissions" screen.
 
 **Messages**
-1. Sending messages to each student alone and get notifications from them.
+1. Sending messages to each student alone.
 2. Making groups so that the admin can send message to a group of students (e.g., make a group of year 1 students so the admin can send a message to all of them once instead of sending to each one)
 3. React to a message with an emoji, send a forward message, reply to a specific message, delete a message and can send images and voice records.
 
